@@ -1,0 +1,54 @@
+From 76ab622bac280ee61a906d970ee9efaac9e07930 Mon Sep 17 00:00:00 2001
+From: Apaczer <94932128+Apaczer@users.noreply.github.com>
+Date: Sat, 12 Dec 2026 21:30:15 +0100
+Subject: [PATCH] Create nano_j2me_libretro.info
+
+from rel. 0.5.68
+---
+ nano_j2me_libretro.info | 33 +++++++++++++++++++++++++++++++++
+ 1 file changed, 33 insertions(+)
+ create mode 100644 nano_j2me_libretro.info
+
+diff --git a/nano_j2me_libretro.info b/nano_j2me_libretro.info
+new file mode 100644
+index 0000000..14b697b
+--- /dev/null
++++ b/nano_j2me_libretro.info
+@@ -0,0 +1,33 @@
++display_name = "Mobile - J2ME (nano_j2me)"
++authors = "nano_j2me contributors"
++supported_extensions = "jar"
++corename = "nano_j2me"
++manufacturer = "Sun Microsystems"
++categories = "Emulator"
++systemname = "J2ME"
++systemid = "j2me"
++database = "Mobile - J2ME"
++# MIT runtime code, separately licensed font data and built-in AMR numeric data.
++# Preserve all applicable MIT, OFL and Apache license/notice files in packages.
++license = "MIT|OFL-1.1|Apache-2.0"
++permissions = ""
++display_version = "0.5.68"
++supports_no_game = "false"
++# Manual states only; architecture/ABI/build dependent, with external resources omitted.
++savestate = "true"
++savestate_features = "basic"
++cheats = "true"
++input_descriptors = "true"
++memory_descriptors = "true"
++libretro_saves = "false"
++core_options = "true"
++core_options_version = "2.0"
++load_subsystem = "false"
++hw_render = "false"
++needs_fullpath = "true"
++disk_control = "false"
++is_experimental = "true"
++notes = "Local JAR MIDlet-1 loading; JAD files are not read. RMS and FileConnection saves are core-managed under <save directory>/nano_j2me/<normalized JAR stem>/. Manual save states are architecture/ABI/build dependent; decoded heap PCM and playback cursors are preserved, native playback handles/queues are cleared, and external files are not rewound. No rewind, runahead, netplay or determinism claim. MIT code, Apache-2.0 AMR data and OFL font notices accompany distribution."
++description = "A native C99 J2ME runtime for MIDP MIDlets, with handset profiles, keypad/pointer input and software video. No external JVM or BIOS is required. Loads local JAR content; JAD and network services are not supported by this core."
++
++gamedir = "java"
+\ No newline at end of file
+-- 
+2.45.2.windows.1
+
