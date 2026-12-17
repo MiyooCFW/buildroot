@@ -4,8 +4,8 @@
 #
 ################################################################################
 
-# Commit version of 2026/12/06 (release 0.5.68)
-LIBRETRO_NANO_J2ME_VERSION = 98b07ee23b9c645614f5b8bdf70c6081a577a2a1
+# Commit version of 2026/12/18 (after 0.5.68 release)
+LIBRETRO_NANO_J2ME_VERSION = ed593d60736e2a64943c57617af2fb930e1ad59e
 LIBRETRO_NANO_J2ME_SITE = https://github.com/lucinhu/nano_j2me.git
 LIBRETRO_NANO_J2ME_SITE_METHOD = git
 LIBRETRO_NANO_J2ME_LICENSE = MIT
