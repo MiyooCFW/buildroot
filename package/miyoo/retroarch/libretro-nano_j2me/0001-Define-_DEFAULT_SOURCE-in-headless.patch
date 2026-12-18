@@ -1,0 +1,31 @@
+From c3058419b86d09a1f56f859345782475626c2469 Mon Sep 17 00:00:00 2001
+From: Apaczer <94932128+Apaczer@users.noreply.github.com>
+Date: Fri, 18 Dec 2026 22:26:17 +0100
+Subject: [PATCH] Define _DEFAULT_SOURCE in headless
+
+fix uClibc build under -std=c99 with only _POSIX_C_SOURCE=200809L,
+uClibc's bits/mman-linux.h hides MAP_ANONYMOUS behind __USE_MISC.
+Defining _DEFAULT_SOURCE enables _BSD_SOURCE/_SVID_SOURCE (__USE_MISC)
+so hl_code_alloc compiles.
+---
+ src/port/posix/nj_port_headless.c | 4 ++++
+ 1 file changed, 4 insertions(+)
+
+diff --git a/src/port/posix/nj_port_headless.c b/src/port/posix/nj_port_headless.c
+index 09afb7e1..2667af8a 100644
+--- a/src/port/posix/nj_port_headless.c
++++ b/src/port/posix/nj_port_headless.c
+@@ -11,6 +11,10 @@
+ #if !defined(_POSIX_C_SOURCE)
+ #define _POSIX_C_SOURCE 200809L
+ #endif
++/* MAP_ANONYMOUS requires __USE_MISC on uClibc (and older glibc) under -std=c99. */
++#if !defined(_DEFAULT_SOURCE)
++#define _DEFAULT_SOURCE 1
++#endif
+ 
+ /*
+  * nano_j2me - nj_port_headless.c
+-- 
+2.34.1
+
