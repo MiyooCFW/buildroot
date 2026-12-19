@@ -1,4 +1,4 @@
-From 0c73c0809f44daa4689991ad0549176f5e8742fe Mon Sep 17 00:00:00 2001
+From 8dd51bc1eb620034a0ad656de7e2ccf6a5fab630 Mon Sep 17 00:00:00 2001
 From: Apaczer <94932128+Apaczer@users.noreply.github.com>
 Date: Wed, 18 Mar 2026 21:22:58 +0100
 Subject: [PATCH] inline `gamedir` with Miyoo's dirnames

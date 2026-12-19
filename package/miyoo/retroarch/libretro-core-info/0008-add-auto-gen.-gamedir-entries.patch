@@ -1,4 +1,4 @@
-From 8fd3bca203966ce725022e8b6e7aaa0c7d447b81 Mon Sep 17 00:00:00 2001
+From e6426c5e93f4b8d5b71baf5da179807a65139837 Mon Sep 17 00:00:00 2001
 From: Apaczer <94932128+Apaczer@users.noreply.github.com>
 Date: Wed, 18 Mar 2026 21:20:18 +0100
 Subject: [PATCH] add auto-gen. `gamedir =` entries

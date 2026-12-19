@@ -1,0 +1,7 @@
+config BR2_PACKAGE_LIBRETRO_NANO_J2ME
+	bool "libretro-nano_j2me"
+	depends on BR2_PACKAGE_RETROARCH
+	help
+	  A J2ME (CLDC 1.1 / MIDP 2.0) runtime written in portable C99.
+
+	  https://github.com/lucinhu/nano_j2me

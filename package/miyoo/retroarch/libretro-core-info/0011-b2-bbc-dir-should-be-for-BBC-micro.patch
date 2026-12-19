@@ -1,4 +1,4 @@
-From 7a7b1b5b8a6c4fb5dd910ffc2423be0e474a6f42 Mon Sep 17 00:00:00 2001
+From edbe9bbd78a462446eef1781e209e1e56b6bab9e Mon Sep 17 00:00:00 2001
 From: Apaczer <94932128+Apaczer@users.noreply.github.com>
 Date: Tue, 19 May 2026 21:34:08 +0200
 Subject: [PATCH] b2: `bbc` dir should be for BBC micro
